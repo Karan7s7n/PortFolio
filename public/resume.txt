@@ -1,0 +1,43 @@
+KARAN SINGH NEGI 
+WEB/App Developer 
+Hno. 51 , Phase 2, Palm Green Colony , G Noida | 6281366065 | karansingh.07@gmail.com | 
+www.linkedin.com/in/karan-singh-negi-0098532b5   
+Aspiring WEB/App Developer (Fresher) with Python, Java, React, Flutter and MySQL. Skilled in building desktop 
+applications, websites and games, with strong problem-solving ability and proven success in coding challenges. 
+EDUCATION 
+Bachelor of Computer Applications (BCA)  
+Guru Gobind Singh Indraprastha University |  CGPA: 9.1 
+EXPERIENCE 
+PoliPulse – Policy Management & Tracking System 
+● Built a full-stack policy management platform using React, TypeScript, and Supabase, featuring role-based 
+dashboards (Admin, Agent, Client), secure authentication, and full CRUD operations. 
+● Implemented real-time policy expiry alerts, advanced search & validation logic, and deployed the application 
+on Vercel with Supabase PostgreSQL backend 
+MyFilm – Movie Discovery Web Application 
+● Developed a responsive movie discovery app using React, TypeScript, and Vite, integrating the TMDB REST API 
+for search, trending, and detailed movie data. 
+● Implemented a scalable service layer, environment-based API security, and robust error handling with a clean, 
+maintainable component architecture 
+Typing Game (Python, Pygame)   
+● Developed an interactive typing game with levels, scoring system, and pause/resume functionality.  
+● Implemented animations and sound effects for engaging user experience.  
+Chrome Dinosaur Game Clone (Java, Swing/AWT)  
+● Built a desktop game clone with obstacle generation, scoring, and animations.  
+● Applied Object-Oriented Programming and GUI development concepts.   
+. 
+KEY ACHIEVEMENTS 
+● Designed and delivered 3+ end-to-end applications (full-stack + frontend + desktop) using React, TypeScript, 
+Python, and Supabase, following clean architecture principles. 
+● Implemented role-based authentication, protected routes, and real-time alerts in a production-ready full-stack 
+application (PoliPulse). 
+● Integrated and optimized third-party REST APIs (TMDB) with secure environment variable handling and scalable 
+service layers. 
+● Achieved 5-Star Rating in Java on HackerRank, demonstrating strong problem-solving and data structure 
+fundamentals. 
+● Solved multiple Java and Python coding challenges on HackerRank, strengthening algorithmic thinking and 
+debugging skills. 
+SKILLS 
+● Programming Languages: Python, Java, Flutter 
+● Databases: MySQL, Subpabase, MongoDB 
+● Frontend: React.js, HTML, CSS 
+● Tools/IDEs: IntelliJ IDEA, Visual Studio Code 

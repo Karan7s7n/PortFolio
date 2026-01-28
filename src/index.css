@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Slytherin Green Portfolio Design System */
+
+@layer base {
+  :root {
+    --background: 255 255% 98%;
+    --foreground: 215 25% 27%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 142 10% 95%;
+    --secondary-foreground: 142 76% 36%;
+
+    --muted: 220 13% 91%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 142 40% 85%;
+    --accent-foreground: 142 76% 36%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 142 76% 36%;
+
+    --radius: 0.75rem;
+
+    /* Portfolio specific design tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 86% 42%));
+    --gradient-subtle: linear-gradient(180deg, hsl(255 255% 98%), hsl(142 10% 97%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(220 13% 96%));
+    
+    --shadow-elegant: 0 10px 30px -10px hsl(142 76% 36% / 0.2);
+    --shadow-glow: 0 0 40px hsl(142 86% 42% / 0.15);
+    --shadow-card: 0 4px 20px -4px hsl(215 25% 27% / 0.1);
+    
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 215 28% 7%;
+    --foreground: 213 31% 91%;
+
+    --card: 215 28% 9%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 215 28% 9%;
+    --popover-foreground: 213 31% 91%;
+
+    --primary: 142 86% 42%;
+    --primary-foreground: 215 28% 7%;
+
+    --secondary: 215 20% 15%;
+    --secondary-foreground: 213 31% 91%;
+
+    --muted: 215 20% 15%;
+    --muted-foreground: 217 10% 65%;
+
+    --accent: 215 20% 18%;
+    --accent-foreground: 142 86% 42%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 213 31% 91%;
+
+    --border: 215 20% 15%;
+    --input: 215 20% 15%;
+    --ring: 142 86% 42%;
+
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(142 86% 42%), hsl(142 96% 48%));
+    --gradient-subtle: linear-gradient(180deg, hsl(215 28% 7%), hsl(215 25% 12%));
+    --gradient-card: linear-gradient(145deg, hsl(215 28% 9%), hsl(215 20% 15%));
+    
+    --shadow-elegant: 0 10px 30px -10px hsl(142 86% 42% / 0.3);
+    --shadow-glow: 0 0 40px hsl(142 96% 48% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Hero section styling */
+  .hero-title {
+    @apply text-5xl md:text-7xl font-bold bg-gradient-to-r from-foreground to-primary bg-clip-text text-transparent;
+  }
+  
+  .hero-subtitle {
+    @apply text-xl md:text-2xl text-muted-foreground font-light;
+  }
+  
+  /* Card components */
+  .portfolio-card {
+    @apply bg-card border border-border rounded-xl p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-card);
+  }
+  
+  .portfolio-card:hover {
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  /* Button variants */
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:opacity-90 px-6 py-3 rounded-lg font-medium transition-all duration-300;
+    background: var(--gradient-primary);
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .btn-primary:hover {
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-2px);
+  }
+  
+  .btn-secondary {
+    background-color: hsl(var(--secondary));
+    color: hsl(var(--secondary-foreground));
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-card);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+  }
+  
+  .btn-secondary:hover {
+    background-color: hsl(var(--secondary) / 0.8);
+    box-shadow: var(--shadow-elegant);
+    transform: translateY(-2px);
+  }
+  
+  /* Section animations */
+  .fade-in {
+    @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+  }
+  
+  .fade-in.visible {
+    @apply opacity-100 translate-y-0;
+  }
+  
+  /* Tech badges */
+  .tech-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+    background: var(--gradient-primary);
+    color: #000000;
+  }
+}
