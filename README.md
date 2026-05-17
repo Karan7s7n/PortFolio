@@ -20,8 +20,11 @@ TypeScript · Vite · Tailwind CSS · HTML · CSS
 📦 **Run Locally:**  
 Clone the repository, install dependencies, and start the development server:
 
-```bash
+``bash
 git clone https://github.com/Karan7s7n/PortFolio.git
 cd PortFolio
 npm install
 npm run dev
+
+
+Made By Karan Singh Negi
